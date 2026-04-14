@@ -1,1 +1,1 @@
-# skinlesion-
+# skin-lesion-detection
